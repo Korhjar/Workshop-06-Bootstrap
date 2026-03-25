@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <title>My First HTML Page</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        p {
+            color: green;
+            font-size: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER + NAVIGATION -->
+    <header>
+        <h1>My Website</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION (Tervetuloa sivuilleni) -->
+    <section class="hero">
+        <h1 style="color: red;">Tervetuloa sivuilleni</h1>
+        <p>Tämä on ensimmäinen HTML-sivuni.</p>
+    </section>
+
+    <!-- KUVA HERO-OSION ALLE -->
+    <section class="hero-image">
+        <img src="kuvahtmlvarten.jpg" alt="Kuva minusta" class="filter-image">
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- WORKSHOP 3: BLOCKQUOTE -->
+        <blockquote class="quote">
+            "The only way to do great work is to love what you do." - Steve Jobs
+        </blockquote>
+
+        <!-- ABOUT ME -->
+        <section id="about">
+            <h2>About Me</h2>
+
+            <p><strong>Kuka olen</strong><br>
+            Moi, olen Jarno! IT-tukiammattilainen Nummelasta, jonka työura on kulkenut mielenkiintoisia polkuja pitkin.</p>
+
+            <p><strong>Tausta ja kokemus</strong><br>
+            Taustaltani olen merkonomi ja sähköasentaja. Ennen IT-alaa ehdin kerätä kokemusta sairaalamaailmasta sekä sähköasentajan hommista.
+            Laitteiston sisälle katsominen on minulle luontevaa sekä kirjaimellisesti että kuvainnollisesti.</p>
+
+            <p><strong>Nykyinen työ ja opinnot</strong><br>
+            Nykyisin työskentelen Luksian tietohallinnossa ja opiskelen samalla IT-tukihenkilön ammattitutkintoa sekä suoritan väyläopintoja
+            Laurea-ammattikorkeakoulussa. Käytännön tekeminen on minulle se paras tapa oppia.</p>
+
+            <p><strong>Kiinnostuksen kohteet</strong><br>
+            Kiinnostukseni kattavat laajan skaalan: verkot, kyberturvallisuus, laitteistokorjaukset ja elektroniikka pitävät aivojeni rattaat
+            pyörimässä myös vapaa-ajalla. Kun sormia ei ole koneen sisällä, ne saattavat olla peliohjaimella tai tikkoja heittämässä.</p>
+
+            <p><strong>Miksi tämä sivusto?</strong><br>
+            Tällä sivustolla jaan osaamistani, projektejani ja oppimispolkuani IT-maailmassa.</p>
+        </section>
+
+        <!-- SERVICES -->
+        <section id="services">
+            <h2>Services</h2>
+
+            <p><strong>IT-tuki ja helpdesk</strong><br>
+            Käytännönläheistä apua laitteiden, ohjelmistojen ja käyttäjäongelmien ratkaisuun selkeällä ja ymmärrettävällä tavalla.</p>
+
+            <p><strong>Laitteistokorjaukset</strong><br>
+            Tietokoneiden ja kannettavien diagnosointi, huolto ja korjaus. Kokemusta myös komponenttitason vianselvityksestä.</p>
+
+            <p><strong>Verkot ja tietoturva</strong><br>
+            Verkkoympäristöjen rakentaminen, ylläpito ja tietoturvakäytänteiden toteuttaminen.</p>
+
+            <p><strong>Laitteiden käyttöönotto ja konfigurointi</strong><br>
+            Tietokoneiden, mobiililaitteiden ja oheislaitteiden asennus ja käyttöönotto organisaatioympäristössä.</p>
+
+            <p><strong>Konsultointi ja neuvonta</strong><br>
+            Tukea IT-hankinnoissa, järjestelmävalinnoissa ja arjen teknisten haasteiden ratkaisemisessa.</p>
+        </section>
+
+        <!-- CONTACT INFO -->
+        <section id="contact">
+            <h2>Contact Info</h2>
+
+            <p><strong>Yhteistyö ja kysymykset</strong><br>
+            Jos haluat keskustella projekteista, yhteistyöstä tai tarvitset apua IT-asioissa, ota rohkeasti yhteyttä.</p>
+
+            <p><strong>Sähköposti</strong><br>
+            korhjar@gmail.com</p>
+        </section>
+
+        <!-- WORKSHOP 3: PSEUDO-CLASS LIST -->
+        <h2>My Hobbies</h2>
+        <ul class="pseudo-list">
+            <li>Gaming</li>
+            <li>Cycling</li>
+            <li>Photography</li>
+        </ul>
+
+        <a href="https://www.ampparit.com/">My favorite website</a>
+
+        <!-- TABLE -->
+        <h2>My Courses</h2>
+        <table>
+            <tr>
+                <th>Course Name</th>
+                <th>Code</th>
+            </tr>
+            <tr>
+                <td>Asiantuntijaviestintä ja projektityö</td>
+                <td>YY00CC89-3012</td>
+            </tr>
+            <tr>
+                <td>Digitaalisen palvelun perusteet</td>
+                <td>ND00CC02-3007</td>
+            </tr>
+            <tr>
+                <td>ICT-infrastruktuurin ja pilvipalveluiden perusteet</td>
+                <td>ND00CC03-3007</td>
+            </tr>
+            <tr>
+                <td>Websivuston kehittäminen</td>
+                <td>ND00CC04-3006</td>
+            </tr>
+        </table>
+
+        <!-- WORKSHOP 4: GRID -->
+        <h2>Grid Layout Example</h2>
+        <div class="grid-container">
+            <div class="grid-item">1</div>
+            <div class="grid-item">2</div>
+            <div class="grid-item">3</div>
+            <div class="grid-item">4</div>
+            <div class="grid-item">5</div>
+            <div class="grid-item">6</div>
+        </div>
+
+        <!-- WORKSHOP 4: FLEXBOX -->
+        <h2>Flexbox Layout Example</h2>
+        <div class="flex-container">
+            <div class="box">Box 1</div>
+            <div class="box">Box 2</div>
+            <div class="box">Box 3</div>
+        </div>
+
+        <!-- WORKSHOP 4: MEDIA QUERY -->
+        <h2>Responsive Box</h2>
+        <div class="responsive-box">Resize the window to see the effect</div>
+
+        <!-- FORM -->
+        <h2>Contact Form</h2>
+        <form>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name">
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email">
+
+            <input type="submit" value="Submit">
+        </form>
+
+        <!-- WORKSHOP 3: TRANSITION BUTTON -->
+        <button class="transition-button">Hover me</button>
+
+        <!-- WORKSHOP 3: ANIMATION BOX -->
+        <div class="animation-box"></div>
+
+        <!-- WORKSHOP 2: CONTENT BOX -->
+        <div class="content-box">
+            <h3>Sample Heading</h3>
+            <p>This is a sample paragraph inside a div element.</p>
+        </div>
+
+        <!-- WORKSHOP 5: RESPONSIVE DESIGN -->
+
+        <h2>Responsive Two-Column Layout</h2>
+        <div class="responsive-container">
+            <div class="column">Column 1</div>
+            <div class="column">Column 2</div>
+        </div>
+
+        <h2>Media Query Box</h2>
+        <div class="media-query-box">Resize the window to see the effect</div>
+
+        <h2>Responsive Navigation Bar</h2>
+        <nav class="responsive-nav">
+            <button class="menu-toggle">☰ Menu</button>
+            <ul class="nav-list">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+
+        <!-- WORKSHOP 6: BOOTSTRAP -->
+
+        <h1>Workshop 6: Bootstrap</h1>
+        <p>Tässä osiossa harjoitellaan Bootstrapin käyttöä responsiivisten komponenttien rakentamiseen.</p>
+
+        <!-- Task 1: Bootstrap Navbar -->
+        <h2>Task 1: Bootstrap Navbar</h2>
+
+        <nav class="navbar navbar-expand-lg navbar-light bg-light mb-4">
+          <div class="container-fluid">
+            <a class="navbar-brand" href="#">Brand</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+              aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+              <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+
+        <!-- Task 2: Bootstrap Grid Layout -->
+        <h2>Task 2: Bootstrap Grid Layout</h2>
+
+        <div class="container mb-4">
+          <div class="row">
+            <div class="col-md-4 col-12 bg-primary text-white p-3">Column 1</div>
+            <div class="col-md-4 col-12 bg-secondary text-white p-3">Column 2</div>
+            <div class="col-md-4 col-12 bg-success text-white p-3">Column 3</div>
+          </div>
+        </div>
+
+        <!-- Task 3: Bootstrap Buttons -->
+        <h2>Task 3: Bootstrap Buttons</h2>
+
+        <button class="btn btn-primary">Primary</button>
+        <button class="btn btn-secondary">Secondary</button>
+        <button class="btn btn-success">Success</button>
+
+        <!-- Task 4: Bootstrap Card -->
+        <h2>Task 4: Bootstrap Card</h2>
+
+        <div class="card" style="width: 18rem;">
+          <img src="kuvahtmlvarten.jpg" class="card-img-top" alt="Card Image">
+          <div class="card-body">
+            <h5 class="card-title">Card Title</h5>
+            <p class="card-text">This is a simple card example using Bootstrap.</p>
+            <a href="#" class="btn btn-primary">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Task 5: Bootstrap Alert -->
+        <h2>Task 5: Bootstrap Alert</h2>
+
+        <div class="alert alert-warning" role="alert">
+          This is a warning alert—check it out!
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Copyright 2025</p>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

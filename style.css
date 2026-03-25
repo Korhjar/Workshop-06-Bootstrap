@@ -1,0 +1,391 @@
+/* =========================================================
+   GLOBAL LAYOUT & TYPOGRAPHY
+   ========================================================= */
+
+body {
+    background-color: #f2f2f2;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: #333;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* =========================================================
+   HEADER & NAVIGATION
+   ========================================================= */
+
+header {
+    background: #ffffff;
+    padding: 20px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+header h1 {
+    margin: 0 0 10px 0;
+    text-align: center;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    list-style: none;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #0077cc;
+}
+
+/* =========================================================
+   HERO SECTION
+   ========================================================= */
+
+.hero {
+    text-align: center;
+    padding: 60px 20px 20px 20px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 20px;
+    color: #555;
+}
+
+/* =========================================================
+   HERO IMAGE — nyt täysin responsiivinen
+   ========================================================= */
+
+.hero-image img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    filter: grayscale(100%);
+    transition: filter 0.3s ease;
+}
+
+.hero-image img:hover {
+    filter: grayscale(0%);
+}
+
+/* =========================================================
+   CONTENT SECTIONS
+   ========================================================= */
+
+section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 40px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+section h2 {
+    font-size: 26px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 5px;
+}
+
+section p {
+    margin-bottom: 15px;
+}
+
+section p strong {
+    font-size: 18px;
+    color: #111;
+}
+
+/* =========================================================
+   BLOCKQUOTE
+   ========================================================= */
+
+.quote {
+    position: relative;
+    padding-left: 20px;
+    font-style: italic;
+    margin-bottom: 40px;
+}
+
+.quote::before {
+    content: '“';
+    font-size: 40px;
+    position: absolute;
+    left: 0;
+    top: -10px;
+    color: lightgray;
+}
+
+/* =========================================================
+   GRID LAYOUT
+   ========================================================= */
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 10px;
+    margin-top: 20px;
+}
+
+.grid-item {
+    background-color: lightgreen;
+    padding: 20px;
+    text-align: center;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* =========================================================
+   FLEXBOX LAYOUT
+   ========================================================= */
+
+.flex-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.box {
+    background-color: lightblue;
+    padding: 20px;
+    text-align: center;
+    border-radius: 6px;
+    border: 1px solid #999;
+}
+
+/* =========================================================
+   RESPONSIVE BOX (Workshop 4)
+   ========================================================= */
+
+.responsive-box {
+    padding: 20px;
+    text-align: center;
+    margin-top: 20px;
+    color: white;
+    border-radius: 6px;
+}
+
+@media (max-width: 600px) {
+    .responsive-box {
+        background-color: lightcoral;
+    }
+}
+
+@media (min-width: 601px) {
+    .responsive-box {
+        background-color: lightseagreen;
+    }
+}
+
+/* =========================================================
+   FORMS
+   ========================================================= */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+input[type="text"],
+input[type="email"] {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+input[type="submit"] {
+    padding: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #45a049;
+}
+
+/* =========================================================
+   TRANSITIONS & ANIMATIONS
+   ========================================================= */
+
+.transition-button {
+    background-color: lightblue;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    border-radius: 6px;
+}
+
+.transition-button:hover {
+    background-color: lightcoral;
+}
+
+.animation-box {
+    width: 50px;
+    height: 50px;
+    background-color: lightgreen;
+    position: relative;
+    animation: move 2s infinite alternate;
+    border-radius: 6px;
+}
+
+@keyframes move {
+    from { left: 0; }
+    to { left: 100px; }
+}
+
+/* =========================================================
+   TABLE
+   ========================================================= */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: white;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+
+th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+}
+
+/* =========================================================
+   WORKSHOP 5 — RESPONSIVE DESIGN
+   ========================================================= */
+
+/* Task 1: Two-column layout */
+.responsive-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.column {
+    flex: 1;
+    padding: 15px;
+    background: #e8f5ff;
+    border-radius: 6px;
+    border: 1px solid #cce6ff;
+    text-align: center;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    .column {
+        flex: 100%;
+    }
+}
+
+/* Task 3: Media query box */
+.media-query-box {
+    padding: 20px;
+    text-align: center;
+    border-radius: 6px;
+    margin-bottom: 30px;
+    color: #fff;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    .media-query-box {
+        background-color: lightcoral;
+    }
+}
+
+@media (min-width: 601px) {
+    .media-query-box {
+        background-color: lightblue;
+    }
+}
+
+/* Task 4: Responsive navigation */
+.responsive-nav {
+    background: #ffffff;
+    padding: 10px;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+.responsive-nav .menu-toggle {
+    display: none;
+    background: #0077cc;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.responsive-nav .nav-list {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+}
+
+.responsive-nav .nav-list a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    .responsive-nav .nav-list {
+        display: none;
+        flex-direction: column;
+        margin-top: 10px;
+    }
+
+    .responsive-nav .menu-toggle {
+        display: block;
+    }
+}
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    color: #555;
+}
